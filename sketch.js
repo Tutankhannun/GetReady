@@ -115,7 +115,7 @@ let busArriveT = 0;
 let crowdHint = 1;
 const RETRY_X = 300;
 const RETRY_Y = 300;
-const RETRY_W = 190;
+const RETRY_W = 320;
 const RETRY_H = 70;
 
 // ───────── 퍼즐 6: 버스 줄 서기 ─────────
@@ -1576,46 +1576,12 @@ function drawRetry(x, y, a) {
   rectMode(CENTER);
   rect(0, 0, RETRY_W, RETRY_H);
 
-  const letters = [
-    [
-      [-70, 18, -70, -18],
-      [-70, -18, -47, -18],
-      [-47, -18, -42, -10],
-      [-42, -10, -47, -2],
-      [-47, -2, -70, -2],
-      [-56, -2, -41, 18],
-    ],
-    [
-      [-28, 18, -28, -18],
-      [-28, -18, -3, -18],
-      [-28, 0, -7, 0],
-      [-28, 18, -3, 18],
-    ],
-    [
-      [12, -18, 42, -18],
-      [27, -18, 27, 18],
-    ],
-    [
-      [53, -18, 68, 1],
-      [83, -18, 68, 1],
-      [68, 1, 68, 18],
-    ],
-  ];
-
-  for (let li = 0; li < letters.length; li++) {
-    for (let si = 0; si < letters[li].length; si++) {
-      const s = letters[li][si];
-      penStroke(
-        [
-          { x: s[0], y: s[1] },
-          { x: s[2], y: s[3] },
-        ],
-        1.1,
-        9300 + li * 40 + si * 5,
-        4.2
-      );
-    }
-  }
+  fill(35, 35, 35, 255 * a);
+  textAlign(CENTER, CENTER);
+  textSize(26);
+  textStyle(BOLD);
+  text("Have a Good Day", 0, 1);
+  textStyle(NORMAL);
 
   pop();
 }
