@@ -1,4 +1,4 @@
-/*! p5.js v1.11.11 October 20, 2025 */
+/*! p5.js v1.11.11 October 20, 2026 */
 (function (f) {
   if (typeof exports === 'object' && typeof module !== 'undefined') {
     module.exports = f()
